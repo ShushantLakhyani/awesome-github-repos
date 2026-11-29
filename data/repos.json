@@ -1339,5 +1339,32 @@
     "description": "A program that reads printed words in pictures and scans and turns them into plain text.",
     "license": "Apache-2.0",
     "added": "2026-11-28"
+  },
+  {
+    "id": 753589979,
+    "repo": "karakeep-app/karakeep",
+    "url": "https://github.com/karakeep-app/karakeep",
+    "category": "self-hosted",
+    "description": "A bookmark app you run yourself to save links, notes and images and find them again later.",
+    "license": "AGPL-3.0",
+    "added": "2026-11-29"
+  },
+  {
+    "id": 649170660,
+    "repo": "Mintplex-Labs/anything-llm",
+    "url": "https://github.com/Mintplex-Labs/anything-llm",
+    "category": "ai",
+    "description": "A desktop and server app that lets you chat with your own documents using an AI model you choose.",
+    "license": "MIT",
+    "added": "2026-11-29"
+  },
+  {
+    "id": 10671623,
+    "repo": "aardappel/treesheets",
+    "url": "https://github.com/aardappel/treesheets",
+    "category": "productivity",
+    "description": "A spreadsheet where every cell can hold its own grid, handy for lists, plans and notes.",
+    "license": "Zlib",
+    "added": "2026-11-29"
   }
 ]

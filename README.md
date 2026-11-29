@@ -2,7 +2,7 @@
 
 A hand-picked list of useful, open-source GitHub repositories. Every repo is checked against the same safety rules before it is listed, and the whole list is re-checked every day.
 
-149 repos · last checked 2026-11-28
+152 repos · last checked 2026-11-29
 
 > **Please read:** every repo here is owned and maintained by someone else. Listing is not an endorsement or a guarantee. Always review code and its licence yourself before you install or run it. Use at your own risk.
 
@@ -31,6 +31,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) - A self-hosted app that lets you ask an AI questions about your own documents and notes. `MIT`
 - [lutzroeder/netron](https://github.com/lutzroeder/netron) - An app that draws a picture of a trained AI model so you can see its layers and parts. `MIT`
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) - Turns PDFs, Word, Excel and other files into clean Markdown that AI tools can read. `MIT`
+- [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) - A desktop and server app that lets you chat with your own documents using an AI model you choose. `MIT`
 - [ollama/ollama](https://github.com/ollama/ollama) - Run open AI models like Llama and Gemma on your own computer with a single command. `MIT`
 - [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) - A Python library with ready-made tools for teaching computers to find patterns in data. `BSD-3-Clause`
 - [unslothai/unsloth](https://github.com/unslothai/unsloth) - A tool that helps you train and run AI language models on your own computer using less memory. `Apache-2.0`
@@ -81,6 +82,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 <a id="productivity"></a>
 ## Productivity and notes
 
+- [aardappel/treesheets](https://github.com/aardappel/treesheets) - A spreadsheet where every cell can hold its own grid, handy for lists, plans and notes. `Zlib`
 - [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) - Open-source workspace for notes, tasks and wikis, similar to Notion. `AGPL-3.0`
 - [freeplane/freeplane](https://github.com/freeplane/freeplane) - A free desktop app for drawing mind maps to plan ideas, notes and projects. `GPL-2.0`
 - [glushchenko/fsnotes](https://github.com/glushchenko/fsnotes) - A notes app for Mac and iPhone that keeps each note as a plain Markdown file you own. `MIT`
@@ -135,6 +137,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [gogs/gogs](https://github.com/gogs/gogs) - A small Git server you run on your own computer to store and share code projects. `MIT`
 - [immich-app/immich](https://github.com/immich-app/immich) - Self-hosted photo and video backup, an alternative to Google Photos. `AGPL-3.0`
 - [kanboard/kanboard](https://github.com/kanboard/kanboard) - A simple task board you run yourself, where cards move across columns as work gets done. `MIT`
+- [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) - A bookmark app you run yourself to save links, notes and images and find them again later. `AGPL-3.0`
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) - A tool you run yourself that checks if your websites are up and alerts you when one goes down. `MIT`
 - [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) - Scans, reads and organises your paper documents into a searchable archive. `GPL-3.0`
 
