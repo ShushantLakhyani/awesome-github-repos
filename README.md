@@ -2,7 +2,7 @@
 
 A hand-picked list of useful, open-source GitHub repositories. Every repo is checked against the same safety rules before it is listed, and the whole list is re-checked every day.
 
-152 repos · last checked 2026-11-29
+155 repos · last checked 2026-11-30
 
 > **Please read:** every repo here is owned and maintained by someone else. Listing is not an endorsement or a guarantee. Always review code and its licence yourself before you install or run it. Use at your own risk.
 
@@ -30,6 +30,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain) - Framework for building apps and agents on top of large language models. `MIT`
 - [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) - A self-hosted app that lets you ask an AI questions about your own documents and notes. `MIT`
 - [lutzroeder/netron](https://github.com/lutzroeder/netron) - An app that draws a picture of a trained AI model so you can see its layers and parts. `MIT`
+- [mem0ai/mem0](https://github.com/mem0ai/mem0) - Gives AI chat apps and agents a memory so they can recall facts about users across chats. `Apache-2.0`
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) - Turns PDFs, Word, Excel and other files into clean Markdown that AI tools can read. `MIT`
 - [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) - A desktop and server app that lets you chat with your own documents using an AI model you choose. `MIT`
 - [ollama/ollama](https://github.com/ollama/ollama) - Run open AI models like Llama and Gemma on your own computer with a single command. `MIT`
@@ -97,6 +98,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [usememos/memos](https://github.com/usememos/memos) - Lightweight self-hosted notes app for quick thoughts and journaling. `MIT`
 - [vnotex/vnote](https://github.com/vnotex/vnote) - A note-taking app for writing in Markdown and plain text. `LGPL-3.0`
 - [xwmx/nb](https://github.com/xwmx/nb) - A command line notebook for writing notes, saving bookmarks and keeping to-do lists in plain text. `AGPL-3.0`
+- [zk-org/zk](https://github.com/zk-org/zk) - A terminal tool that helps you write, link and search a folder of plain text notes. `GPL-3.0`
 
 <a id="design"></a>
 ## Design and UI
@@ -131,6 +133,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [appwrite/appwrite](https://github.com/appwrite/appwrite) - A backend you can run yourself that gives apps logins, databases, file storage and functions. `BSD-3-Clause`
 - [coollabsio/coolify](https://github.com/coollabsio/coolify) - A tool that lets you put your apps and databases online using your own servers. `Apache-2.0`
 - [docusealco/docuseal](https://github.com/docusealco/docuseal) - A self-hosted app for building PDF forms that people can fill in and sign online. `AGPL-3.0`
+- [dokku/dokku](https://github.com/dokku/dokku) - Lets you run your own small app hosting server that deploys apps when you push code with git. `MIT`
 - [gethomepage/homepage](https://github.com/gethomepage/homepage) - A start page you host yourself that shows all your home server apps and their status in one place. `GPL-3.0`
 - [glanceapp/glance](https://github.com/glanceapp/glance) - A home page you run yourself that shows news, weather, videos and server status in one screen. `AGPL-3.0`
 - [go-gitea/gitea](https://github.com/go-gitea/gitea) - A code hosting app you run on your own server to store projects, track issues and review changes. `MIT`

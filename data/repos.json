@@ -1366,5 +1366,32 @@
     "description": "A spreadsheet where every cell can hold its own grid, handy for lists, plans and notes.",
     "license": "Zlib",
     "added": "2026-11-29"
+  },
+  {
+    "id": 10567197,
+    "repo": "dokku/dokku",
+    "url": "https://github.com/dokku/dokku",
+    "category": "self-hosted",
+    "description": "Lets you run your own small app hosting server that deploys apps when you push code with git.",
+    "license": "MIT",
+    "added": "2026-11-30"
+  },
+  {
+    "id": 656099147,
+    "repo": "mem0ai/mem0",
+    "url": "https://github.com/mem0ai/mem0",
+    "category": "ai",
+    "description": "Gives AI chat apps and agents a memory so they can recall facts about users across chats.",
+    "license": "Apache-2.0",
+    "added": "2026-11-30"
+  },
+  {
+    "id": 323932509,
+    "repo": "zk-org/zk",
+    "url": "https://github.com/zk-org/zk",
+    "category": "productivity",
+    "description": "A terminal tool that helps you write, link and search a folder of plain text notes.",
+    "license": "GPL-3.0",
+    "added": "2026-11-30"
   }
 ]
