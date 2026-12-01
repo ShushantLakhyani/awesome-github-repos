@@ -2,7 +2,7 @@
 
 A hand-picked list of useful, open-source GitHub repositories. Every repo is checked against the same safety rules before it is listed, and the whole list is re-checked every day.
 
-155 repos · last checked 2026-11-30
+158 repos · last checked 2026-12-01
 
 > **Please read:** every repo here is owned and maintained by someone else. Listing is not an endorsement or a guarantee. Always review code and its licence yourself before you install or run it. Use at your own risk.
 
@@ -49,6 +49,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [dequelabs/axe-core](https://github.com/dequelabs/axe-core) - A testing library that checks web pages for problems that make them hard to use for people with disabilities. `MPL-2.0`
 - [docsifyjs/docsify](https://github.com/docsifyjs/docsify) - A tool that shows a folder of Markdown files as a documentation website without a build step. `MIT`
 - [fastlane/fastlane](https://github.com/fastlane/fastlane) - A tool that automates building, testing and releasing iOS and Android apps. `MIT`
+- [fullcalendar/fullcalendar](https://github.com/fullcalendar/fullcalendar) - A JavaScript calendar library where you can drag and drop events onto a web page. `MIT`
 - [gohugoio/hugo](https://github.com/gohugoio/hugo) - Turns folders of text files into a full website you can put online with no server code. `Apache-2.0`
 - [gokcehan/lf](https://github.com/gokcehan/lf) - A simple file manager for the terminal that you move around with the keyboard. `MIT`
 - [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) - Lightweight tool for testing APIs in the browser, an open alternative to Postman. `MIT`
@@ -84,6 +85,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 ## Productivity and notes
 
 - [aardappel/treesheets](https://github.com/aardappel/treesheets) - A spreadsheet where every cell can hold its own grid, handy for lists, plans and notes. `Zlib`
+- [actualbudget/actual](https://github.com/actualbudget/actual) - Open-source app for planning a monthly budget and tracking where your money goes. `MIT`
 - [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) - Open-source workspace for notes, tasks and wikis, similar to Notion. `AGPL-3.0`
 - [freeplane/freeplane](https://github.com/freeplane/freeplane) - A free desktop app for drawing mind maps to plan ideas, notes and projects. `GPL-2.0`
 - [glushchenko/fsnotes](https://github.com/glushchenko/fsnotes) - A notes app for Mac and iPhone that keeps each note as a plain Markdown file you own. `MIT`
@@ -143,6 +145,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) - A bookmark app you run yourself to save links, notes and images and find them again later. `AGPL-3.0`
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) - A tool you run yourself that checks if your websites are up and alerts you when one goes down. `MIT`
 - [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) - Scans, reads and organises your paper documents into a searchable archive. `GPL-3.0`
+- [sissbruecker/linkding](https://github.com/sissbruecker/linkding) - A simple self-hosted place to save web links and find them again later. `MIT`
 
 <a id="data"></a>
 ## Data and visualization

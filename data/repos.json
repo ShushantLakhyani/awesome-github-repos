@@ -1393,5 +1393,32 @@
     "description": "A terminal tool that helps you write, link and search a folder of plain text notes.",
     "license": "GPL-3.0",
     "added": "2026-11-30"
+  },
+  {
+    "id": 486815039,
+    "repo": "actualbudget/actual",
+    "url": "https://github.com/actualbudget/actual",
+    "category": "productivity",
+    "description": "Open-source app for planning a monthly budget and tracking where your money goes.",
+    "license": "MIT",
+    "added": "2026-12-01"
+  },
+  {
+    "id": 194212327,
+    "repo": "sissbruecker/linkding",
+    "url": "https://github.com/sissbruecker/linkding",
+    "category": "self-hosted",
+    "description": "A simple self-hosted place to save web links and find them again later.",
+    "license": "MIT",
+    "added": "2026-12-01"
+  },
+  {
+    "id": 381979,
+    "repo": "fullcalendar/fullcalendar",
+    "url": "https://github.com/fullcalendar/fullcalendar",
+    "category": "dev",
+    "description": "A JavaScript calendar library where you can drag and drop events onto a web page.",
+    "license": "MIT",
+    "added": "2026-12-01"
   }
 ]
