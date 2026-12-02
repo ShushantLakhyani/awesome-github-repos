@@ -1420,5 +1420,41 @@
     "description": "A JavaScript calendar library where you can drag and drop events onto a web page.",
     "license": "MIT",
     "added": "2026-12-01"
+  },
+  {
+    "id": 345922282,
+    "repo": "Milkdown/milkdown",
+    "url": "https://github.com/Milkdown/milkdown",
+    "category": "dev",
+    "description": "A toolkit for building rich Markdown editors on the web with plugins.",
+    "license": "MIT",
+    "added": "2026-12-02"
+  },
+  {
+    "id": 192925833,
+    "repo": "prisma/orm",
+    "url": "https://github.com/prisma/orm",
+    "category": "data",
+    "description": "A tool that lets developers read and write database data using TypeScript code.",
+    "license": "Apache-2.0",
+    "added": "2026-12-02"
+  },
+  {
+    "id": 20787122,
+    "repo": "PostgREST/postgrest",
+    "url": "https://github.com/PostgREST/postgrest",
+    "category": "data",
+    "description": "A server that turns a Postgres database into a simple web API.",
+    "license": "MIT",
+    "added": "2026-12-02"
+  },
+  {
+    "id": 683347556,
+    "repo": "tursodatabase/turso",
+    "url": "https://github.com/tursodatabase/turso",
+    "category": "data",
+    "description": "A small SQL database written in Rust that works like SQLite.",
+    "license": "MIT",
+    "added": "2026-12-02"
   }
 ]

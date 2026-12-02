@@ -2,7 +2,7 @@
 
 A hand-picked list of useful, open-source GitHub repositories. Every repo is checked against the same safety rules before it is listed, and the whole list is re-checked every day.
 
-158 repos · last checked 2026-12-01
+162 repos · last checked 2026-12-02
 
 > **Please read:** every repo here is owned and maintained by someone else. Listing is not an endorsement or a guarantee. Always review code and its licence yourself before you install or run it. Use at your own risk.
 
@@ -64,6 +64,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [microsoft/monaco-editor](https://github.com/microsoft/monaco-editor) - A code editor that runs inside a web page, the same one that powers VS Code. `MIT`
 - [microsoft/vscode](https://github.com/microsoft/vscode) - Source code of Visual Studio Code, the popular free code editor. `MIT`
 - [mikefarah/yq](https://github.com/mikefarah/yq) - A command line tool for reading and editing YAML, JSON, XML and CSV files. `MIT`
+- [Milkdown/milkdown](https://github.com/Milkdown/milkdown) - A toolkit for building rich Markdown editors on the web with plugins. `MIT`
 - [mingrammer/diagrams](https://github.com/mingrammer/diagrams) - Lets you draw pictures of cloud systems by writing short Python code instead of dragging boxes. `MIT`
 - [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) - A set of themes, plugins and shortcuts that make the Zsh command line easier to use. `MIT`
 - [pa11y/pa11y](https://github.com/pa11y/pa11y) - A tool that checks web pages for problems that make them hard to use for people with disabilities. `LGPL-3.0`
@@ -164,8 +165,11 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [mwaskom/seaborn](https://github.com/mwaskom/seaborn) - A Python library that turns tables of numbers into clear charts with very little code. `BSD-3-Clause`
 - [plotly/dash](https://github.com/plotly/dash) - A Python framework for building interactive web dashboards with charts, sliders and dropdowns. `MIT`
 - [plotly/plotly.js](https://github.com/plotly/plotly.js) - A JavaScript library for drawing many kinds of charts and graphs in web pages. `MIT`
+- [PostgREST/postgrest](https://github.com/PostgREST/postgrest) - A server that turns a Postgres database into a simple web API. `MIT`
+- [prisma/orm](https://github.com/prisma/orm) - A tool that lets developers read and write database data using TypeScript code. `Apache-2.0`
 - [simonw/datasette](https://github.com/simonw/datasette) - A tool for exploring data and sharing it online as a simple website. `Apache-2.0`
 - [streamlit/streamlit](https://github.com/streamlit/streamlit) - A Python library that turns a short script into a web page with charts, tables and buttons. `Apache-2.0`
+- [tursodatabase/turso](https://github.com/tursodatabase/turso) - A small SQL database written in Rust that works like SQLite. `MIT`
 
 <a id="learning"></a>
 ## Learning
