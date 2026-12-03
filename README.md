@@ -2,7 +2,7 @@
 
 A hand-picked list of useful, open-source GitHub repositories. Every repo is checked against the same safety rules before it is listed, and the whole list is re-checked every day.
 
-162 repos · last checked 2026-12-02
+165 repos · last checked 2026-12-03
 
 > **Please read:** every repo here is owned and maintained by someone else. Listing is not an endorsement or a guarantee. Always review code and its licence yourself before you install or run it. Use at your own risk.
 
@@ -48,6 +48,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [codex-team/editor.js](https://github.com/codex-team/editor.js) - A block-based text editor for web pages that saves what you write as clean data. `Apache-2.0`
 - [dequelabs/axe-core](https://github.com/dequelabs/axe-core) - A testing library that checks web pages for problems that make them hard to use for people with disabilities. `MPL-2.0`
 - [docsifyjs/docsify](https://github.com/docsifyjs/docsify) - A tool that shows a folder of Markdown files as a documentation website without a build step. `MIT`
+- [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) - A TypeScript toolkit for talking to SQL databases using code that is checked for mistakes. `Apache-2.0`
 - [fastlane/fastlane](https://github.com/fastlane/fastlane) - A tool that automates building, testing and releasing iOS and Android apps. `MIT`
 - [fullcalendar/fullcalendar](https://github.com/fullcalendar/fullcalendar) - A JavaScript calendar library where you can drag and drop events onto a web page. `MIT`
 - [gohugoio/hugo](https://github.com/gohugoio/hugo) - Turns folders of text files into a full website you can put online with no server code. `Apache-2.0`
@@ -75,6 +76,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) - A tool that picks the next version number and publishes new releases of software automatically. `MIT`
 - [sharkdp/bat](https://github.com/sharkdp/bat) - A command line tool that shows file contents with colours, line numbers and Git changes. `Apache-2.0`
 - [sharkdp/fd](https://github.com/sharkdp/fd) - A command line tool for finding files and folders by name using short, simple commands. `Apache-2.0`
+- [TanStack/query](https://github.com/TanStack/query) - Helps web apps fetch, cache and update data from a server without writing the plumbing. `MIT`
 - [Textualize/rich](https://github.com/Textualize/rich) - A Python library that adds colours, tables, progress bars and neat formatting to terminal output. `MIT`
 - [Textualize/textual](https://github.com/Textualize/textual) - A Python toolkit for making apps with buttons and menus that run inside a terminal window. `MIT`
 - [ueberdosis/tiptap](https://github.com/ueberdosis/tiptap) - A toolkit for building rich text editors that you can shape to fit your site. `MIT`
@@ -210,6 +212,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - A file manager that runs in the terminal and shows file and image previews. `MIT`
 - [syncthing/syncthing](https://github.com/syncthing/syncthing) - Keeps files in sync across your devices directly, without any cloud service. `MPL-2.0`
 - [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) - A program that reads printed words in pictures and scans and turns them into plain text. `Apache-2.0`
+- [typst/typst](https://github.com/typst/typst) - A markup-based typesetting system for writing documents and papers that is easy to learn. `Apache-2.0`
 - [veeso/termscp](https://github.com/veeso/termscp) - A terminal app for browsing and moving files over SFTP, FTP, S3 and similar. `MIT`
 - [yorukot/superfile](https://github.com/yorukot/superfile) - A modern file manager that runs inside the terminal window. `MIT`
 

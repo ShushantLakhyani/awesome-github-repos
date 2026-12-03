@@ -1456,5 +1456,32 @@
     "description": "A small SQL database written in Rust that works like SQLite.",
     "license": "MIT",
     "added": "2026-12-02"
+  },
+  {
+    "id": 210702427,
+    "repo": "typst/typst",
+    "url": "https://github.com/typst/typst",
+    "category": "utilities",
+    "description": "A markup-based typesetting system for writing documents and papers that is easy to learn.",
+    "license": "Apache-2.0",
+    "added": "2026-12-03"
+  },
+  {
+    "id": 207645083,
+    "repo": "TanStack/query",
+    "url": "https://github.com/TanStack/query",
+    "category": "dev",
+    "description": "Helps web apps fetch, cache and update data from a server without writing the plumbing.",
+    "license": "MIT",
+    "added": "2026-12-03"
+  },
+  {
+    "id": 379865325,
+    "repo": "drizzle-team/drizzle-orm",
+    "url": "https://github.com/drizzle-team/drizzle-orm",
+    "category": "dev",
+    "description": "A TypeScript toolkit for talking to SQL databases using code that is checked for mistakes.",
+    "license": "Apache-2.0",
+    "added": "2026-12-03"
   }
 ]
