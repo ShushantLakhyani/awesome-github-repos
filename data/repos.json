@@ -1483,5 +1483,32 @@
     "description": "A TypeScript toolkit for talking to SQL databases using code that is checked for mistakes.",
     "license": "Apache-2.0",
     "added": "2026-12-03"
+  },
+  {
+    "id": 600596928,
+    "repo": "LibreChat-AI/LibreChat",
+    "url": "https://github.com/LibreChat-AI/LibreChat",
+    "category": "ai",
+    "description": "A chat app you host yourself that lets you talk to many different AI models in one place.",
+    "license": "MIT",
+    "added": "2026-12-04"
+  },
+  {
+    "id": 338984146,
+    "repo": "frappe/lms",
+    "url": "https://github.com/frappe/lms",
+    "category": "learning",
+    "description": "An open source system for building online courses with lessons, quizzes and progress tracking.",
+    "license": "AGPL-3.0",
+    "added": "2026-12-04"
+  },
+  {
+    "id": 65848095,
+    "repo": "requarks/wiki",
+    "url": "https://github.com/requarks/wiki",
+    "category": "self-hosted",
+    "description": "A wiki app you run on your own server so a team can write and share pages together.",
+    "license": "AGPL-3.0",
+    "added": "2026-12-04"
   }
 ]

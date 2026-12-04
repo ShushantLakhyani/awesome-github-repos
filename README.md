@@ -2,7 +2,7 @@
 
 A hand-picked list of useful, open-source GitHub repositories. Every repo is checked against the same safety rules before it is listed, and the whole list is re-checked every day.
 
-165 repos · last checked 2026-12-03
+168 repos · last checked 2026-12-04
 
 > **Please read:** every repo here is owned and maintained by someone else. Listing is not an endorsement or a guarantee. Always review code and its licence yourself before you install or run it. Use at your own risk.
 
@@ -29,6 +29,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [huggingface/transformers](https://github.com/huggingface/transformers) - Library of ready-made AI models for text, images and audio, usable in a few lines of Python. `Apache-2.0`
 - [langchain-ai/langchain](https://github.com/langchain-ai/langchain) - Framework for building apps and agents on top of large language models. `MIT`
 - [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) - A self-hosted app that lets you ask an AI questions about your own documents and notes. `MIT`
+- [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) - A chat app you host yourself that lets you talk to many different AI models in one place. `MIT`
 - [lutzroeder/netron](https://github.com/lutzroeder/netron) - An app that draws a picture of a trained AI model so you can see its layers and parts. `MIT`
 - [mem0ai/mem0](https://github.com/mem0ai/mem0) - Gives AI chat apps and agents a memory so they can recall facts about users across chats. `Apache-2.0`
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) - Turns PDFs, Word, Excel and other files into clean Markdown that AI tools can read. `MIT`
@@ -148,6 +149,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [karakeep-app/karakeep](https://github.com/karakeep-app/karakeep) - A bookmark app you run yourself to save links, notes and images and find them again later. `AGPL-3.0`
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) - A tool you run yourself that checks if your websites are up and alerts you when one goes down. `MIT`
 - [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) - Scans, reads and organises your paper documents into a searchable archive. `GPL-3.0`
+- [requarks/wiki](https://github.com/requarks/wiki) - A wiki app you run on your own server so a team can write and share pages together. `AGPL-3.0`
 - [sissbruecker/linkding](https://github.com/sissbruecker/linkding) - A simple self-hosted place to save web links and find them again later. `MIT`
 
 <a id="data"></a>
@@ -178,6 +180,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 
 - [a11yproject/a11yproject.com](https://github.com/a11yproject/a11yproject.com) - A community guide with tips for making websites easier for everyone to use. `Apache-2.0`
 - [ankidroid/Anki-Android](https://github.com/ankidroid/Anki-Android) - A free app for Android phones that quizzes you with flashcards so facts stick in memory. `GPL-3.0`
+- [frappe/lms](https://github.com/frappe/lms) - An open source system for building online courses with lessons, quizzes and progress tracking. `AGPL-3.0`
 - [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) - Free, self-paced curriculum for learning to code, with projects and certifications. `BSD-3-Clause`
 - [hemanth/functional-programming-jargon](https://github.com/hemanth/functional-programming-jargon) - A word list that explains hard functional programming terms with plain words and small code examples. `MIT`
 - [hneemann/Digital](https://github.com/hneemann/Digital) - A desktop app where students draw logic circuits and watch how they work. `GPL-3.0`
