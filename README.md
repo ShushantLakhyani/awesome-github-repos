@@ -2,7 +2,7 @@
 
 A hand-picked list of useful, open-source GitHub repositories. Every repo is checked against the same safety rules before it is listed, and the whole list is re-checked every day.
 
-168 repos · last checked 2026-12-04
+173 repos · last checked 2026-12-05
 
 > **Please read:** every repo here is owned and maintained by someone else. Listing is not an endorsement or a guarantee. Always review code and its licence yourself before you install or run it. Use at your own risk.
 
@@ -58,6 +58,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [jekyll/jekyll](https://github.com/jekyll/jekyll) - A tool that turns plain text and Markdown files into a ready-to-host website or blog. `MIT`
 - [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) - Simple terminal interface for Git that makes staging, committing and branching faster. `MIT`
 - [junegunn/fzf](https://github.com/junegunn/fzf) - Command-line fuzzy finder for quickly picking files, past commands and more. `MIT`
+- [kestra-io/kestra](https://github.com/kestra-io/kestra) - A tool for planning and running automatic tasks and data jobs across many systems. `Apache-2.0`
 - [KittyGiraudel/a11y-dialog](https://github.com/KittyGiraudel/a11y-dialog) - A small script for making pop-up boxes on websites that everyone can use. `MIT`
 - [koalaman/shellcheck](https://github.com/koalaman/shellcheck) - A checker that reads your shell scripts and points out mistakes before you run them. `GPL-3.0`
 - [markdown-it/markdown-it](https://github.com/markdown-it/markdown-it) - A JavaScript library that turns Markdown text into HTML and lets you add your own rules. `MIT`
@@ -77,9 +78,11 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [semantic-release/semantic-release](https://github.com/semantic-release/semantic-release) - A tool that picks the next version number and publishes new releases of software automatically. `MIT`
 - [sharkdp/bat](https://github.com/sharkdp/bat) - A command line tool that shows file contents with colours, line numbers and Git changes. `Apache-2.0`
 - [sharkdp/fd](https://github.com/sharkdp/fd) - A command line tool for finding files and folders by name using short, simple commands. `Apache-2.0`
+- [supabase/supabase](https://github.com/supabase/supabase) - A set of tools for building apps with a Postgres database, sign-in and file storage. `Apache-2.0`
 - [TanStack/query](https://github.com/TanStack/query) - Helps web apps fetch, cache and update data from a server without writing the plumbing. `MIT`
 - [Textualize/rich](https://github.com/Textualize/rich) - A Python library that adds colours, tables, progress bars and neat formatting to terminal output. `MIT`
 - [Textualize/textual](https://github.com/Textualize/textual) - A Python toolkit for making apps with buttons and menus that run inside a terminal window. `MIT`
+- [typeorm/typeorm](https://github.com/typeorm/typeorm) - A library that lets code in JavaScript and TypeScript talk to many kinds of databases. `MIT`
 - [ueberdosis/tiptap](https://github.com/ueberdosis/tiptap) - A toolkit for building rich text editors that you can shape to fit your site. `MIT`
 - [usebruno/bruno](https://github.com/usebruno/bruno) - A desktop app for trying out and testing web APIs, with files you can keep in your project. `MIT`
 - [vuejs/vitepress](https://github.com/vuejs/vitepress) - Turns a folder of Markdown files into a documentation website built with Vue and Vite. `MIT`
@@ -155,6 +158,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 <a id="data"></a>
 ## Data and visualization
 
+- [apache/airflow](https://github.com/apache/airflow) - A platform for writing, scheduling and watching data jobs that run in steps. `Apache-2.0`
 - [apache/echarts](https://github.com/apache/echarts) - A JavaScript library for drawing interactive charts and graphs on web pages. `Apache-2.0`
 - [apache/superset](https://github.com/apache/superset) - Data exploration and dashboard tool for building charts straight from your databases. `Apache-2.0`
 - [chartdb/chartdb](https://github.com/chartdb/chartdb) - A web tool for drawing and understanding database layouts as simple diagrams. `AGPL-3.0`
@@ -163,6 +167,7 @@ A hand-picked list of useful, open-source GitHub repositories. Every repo is che
 - [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) - A desktop app for browsing, editing and querying many kinds of databases. `Apache-2.0`
 - [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) - A web app where you draw database tables and links, then turn the drawing into SQL code. `AGPL-3.0`
 - [duckdb/duckdb](https://github.com/duckdb/duckdb) - Fast in-process database for analysing data with SQL right on your laptop. `MIT`
+- [etcd-io/etcd](https://github.com/etcd-io/etcd) - A small, reliable store for key and value data used by systems that run on many machines. `Apache-2.0`
 - [gradio-app/gradio](https://github.com/gradio-app/gradio) - A Python library for making simple web pages to try out and share machine learning models. `Apache-2.0`
 - [grafana/grafana](https://github.com/grafana/grafana) - An open source tool for building dashboards with charts that show data from many sources. `AGPL-3.0`
 - [marimo-team/marimo](https://github.com/marimo-team/marimo) - A Python notebook where cells update each other and that can be shared as an app. `Apache-2.0`

@@ -1510,5 +1510,50 @@
     "description": "A wiki app you run on your own server so a team can write and share pages together.",
     "license": "AGPL-3.0",
     "added": "2026-12-04"
+  },
+  {
+    "id": 204164353,
+    "repo": "kestra-io/kestra",
+    "url": "https://github.com/kestra-io/kestra",
+    "category": "dev",
+    "description": "A tool for planning and running automatic tasks and data jobs across many systems.",
+    "license": "Apache-2.0",
+    "added": "2026-12-05"
+  },
+  {
+    "id": 33884891,
+    "repo": "apache/airflow",
+    "url": "https://github.com/apache/airflow",
+    "category": "data",
+    "description": "A platform for writing, scheduling and watching data jobs that run in steps.",
+    "license": "Apache-2.0",
+    "added": "2026-12-05"
+  },
+  {
+    "id": 214587193,
+    "repo": "supabase/supabase",
+    "url": "https://github.com/supabase/supabase",
+    "category": "dev",
+    "description": "A set of tools for building apps with a Postgres database, sign-in and file storage.",
+    "license": "Apache-2.0",
+    "added": "2026-12-05"
+  },
+  {
+    "id": 52773157,
+    "repo": "typeorm/typeorm",
+    "url": "https://github.com/typeorm/typeorm",
+    "category": "dev",
+    "description": "A library that lets code in JavaScript and TypeScript talk to many kinds of databases.",
+    "license": "MIT",
+    "added": "2026-12-05"
+  },
+  {
+    "id": 11225014,
+    "repo": "etcd-io/etcd",
+    "url": "https://github.com/etcd-io/etcd",
+    "category": "data",
+    "description": "A small, reliable store for key and value data used by systems that run on many machines.",
+    "license": "Apache-2.0",
+    "added": "2026-12-05"
   }
 ]
